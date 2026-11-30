@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {"item": "minecraft:netherite_ingot"},
+    {"item": "minecraft:diamond_sword"},
+    {"item": "minecraft:lightning_rod"},
+    {"item": "minecraft:packed_ice"},
+    {"item": "minecraft:water_bucket"}
+  ],
+  "result": {"item": "kagurabachi:kuregumo"}
+}

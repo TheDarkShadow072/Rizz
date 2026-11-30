@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {"item": "minecraft:netherite_ingot"},
+    {"item": "minecraft:diamond_sword"},
+    {"item": "minecraft:tropical_fish"},
+    {"item": "minecraft:tropical_fish"},
+    {"item": "minecraft:tropical_fish"}
+  ],
+  "result": {"item": "kagurabachi:enten"}
+}
